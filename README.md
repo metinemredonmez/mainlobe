@@ -37,4 +37,4 @@ The project grew out of these public references. They are not redistributed in t
 
 ## License
 
-No license has been chosen yet. Until one is added, all rights are reserved.
+Released under the [MIT License](LICENSE).
