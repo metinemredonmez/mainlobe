@@ -1,0 +1,10 @@
+# Third-party reference documents are not redistributed in this repository
+*.pdf
+
+# Local research working files
+research_notes/
+reports/
+
+# OS and tooling
+.DS_Store
+.claude/
