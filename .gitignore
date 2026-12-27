@@ -8,3 +8,5 @@ reports/
 # OS and tooling
 .DS_Store
 .claude/
+.venv/
+__pycache__/

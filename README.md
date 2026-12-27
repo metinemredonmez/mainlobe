@@ -2,7 +2,7 @@
 
 Open software for electromagnetic sensing systems (radar, RF and synthetic aperture radar) and for the engineering process used to build and test them.
 
-> **Status: early stage.** Research and scoping are in progress. There is no released code yet; the tracks below are planned and the list may still change.
+> **Status: early stage.** Research and scoping are in progress. The first small tool is [`se/trace`](se/trace/); everything else below is planned and the list may still change.
 
 ## Why
 
@@ -17,7 +17,23 @@ mainlobe is an umbrella for several small projects that live in this one reposit
 | [`lab`](lab/) | Interactive radar and EM calculators and simulations in the browser, with an AI tutor that explains each result | Planned |
 | [`agents`](agents/) | An agent interface (MCP) for open-source EM solvers, with checks that catch wrong results, and a benchmark for such agents | Planned |
 | [`sar`](sar/) | Natural-language questions over open SAR archives such as Sentinel-1 and NISAR, answered by running real processing jobs | Planned |
-| [`se`](se/) | A requirements and verification workspace based on the NASA Systems Engineering Handbook | Planned |
+| [`se`](se/) | A requirements and verification workspace based on the NASA Systems Engineering Handbook | First tool: [`se/trace`](se/trace/) |
+
+## Getting started
+
+```bash
+gh repo clone metinemredonmez/mainlobe
+cd mainlobe
+```
+
+There is nothing to build yet, and no environment variables or secrets are needed. The only runnable code so far is the requirement traceability check in [`se/trace`](se/trace/). It needs Python 3 and PyYAML:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r se/trace/requirements.txt
+cd se/trace && python -m unittest test_reqtrace -v
+```
 
 ## Scope
 
