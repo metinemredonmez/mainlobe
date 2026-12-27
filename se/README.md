@@ -2,7 +2,7 @@
 
 A requirements and verification workspace based on the NASA Systems Engineering Handbook.
 
-**Status: planned.** No code yet.
+**Status: early.** The first tool is [`trace`](trace/), a requirement-to-test traceability check. The rest is planned.
 
 ## What it will do
 
